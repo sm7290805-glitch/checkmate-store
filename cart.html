@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Bag - Checkmate</title>
+<link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">CHECKMATE</div>
+  <div>🛒 (<span id="cart-count">0</span>)</div>
+</header>
+
+<section class="cart-page">
+
+  <!-- LEFT -->
+  <div class="cart-left">
+    <h1>YOUR BAG (<span id="cart-count2">0</span>)</h1>
+    <div id="cart-items"></div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="cart-right">
+    <h3>ORDER SUMMARY</h3>
+    <p>Total: ₹<span id="cart-total">0</span></p>
+    <button onclick="goCheckout()">CHECKOUT</button>
+  </div>
+
+</section>
+
+<section id="empty-cart" class="empty">
+  <h2>Your bag is empty</h2>
+  <button onclick="window.location='index.html'">Continue Shopping</button>
+</section>
+
+<script src="cart.js"></script>
+
+</body>
+</html>

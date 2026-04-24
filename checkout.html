@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Checkmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">CHECKMATE</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="retro.html">Retro</a>
+    <a href="boots.html">Boots</a>
+  </nav>
+
+  <div class="icons">
+    <span onclick="goCart()">🛒 (<span id="cart-count">0</span>)</span>
+  </div>
+</header>
+
+<!-- CHECKOUT -->
+<section class="checkout-page">
+
+  <h2>Fill Your Order Details</h2>
+
+  <div class="form-box">
+
+    <input id="name" placeholder="Name">
+    <input id="address" placeholder="Address">
+    <input id="landmark" placeholder="Landmark">
+    <input id="district" placeholder="District">
+    <input id="post" placeholder="Post Office">
+    <input id="pincode" placeholder="Pincode">
+    <input id="phone" placeholder="Phone Number">
+    <input id="altphone" placeholder="Alternative Number">
+
+  </div>
+
+  <!-- TERMS -->
+  <div class="terms">
+    <h3>🟩 Terms & Conditions</h3>
+
+    <p>1. You must record a proper video while opening the parcel.</p>
+    <p>2. Replacement only if product is damaged/missing.</p>
+    <p>3. No replacement for size issues.</p>
+    <p>4. Wrong product will be replaced.</p>
+
+    <p><b>➡ Delivery Time:</b> 15–20 Days</p>
+    <p><b>➡ Tracking will be provided ❤️</b></p>
+
+    <p><b>Payment Method:</b> 8583025727 (GPay / PhonePe)</p>
+    <p><b>No Cash On Delivery</b></p>
+  </div>
+
+  <!-- ORDER BUTTON -->
+  <button class="order-btn" onclick="sendOrder()">
+    Place Order on WhatsApp
+  </button>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

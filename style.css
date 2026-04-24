@@ -1,0 +1,516 @@
+/* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0b0f19;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+/* ================= TOP BAR ================= */
+.top-strip {
+  background: #0d1320;
+  display: flex;
+  justify-content: space-around;
+  padding: 6px;
+  font-size: 12px;
+  color: #aaa;
+  border-bottom: 1px solid #1c2235;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #0b0f19;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a {
+  margin: 0 12px;
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.sale {
+  color: red;
+}
+
+/* SEARCH + CART */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#search {
+  padding: 6px;
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+}
+
+/* ================= HERO TOP ================= */
+.hero-top {
+  height: 260px;
+  background: linear-gradient(90deg, #0b0f19 0%, #020617 100%);
+  display: flex;
+  align-items: center;
+  padding-left: 70px;
+}
+
+.hero-top-inner {
+  max-width: 600px;
+}
+
+.hero-top .tag {
+  color: #facc15;
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.hero-top h1 {
+  font-size: 90px;
+  font-weight: 800;
+  line-height: 0.95;
+  margin: 0 0 20px;
+  color: #e5e5e5;
+}
+
+.hero-top button {
+  padding: 12px 28px;
+  border: 2px solid #e5e5e5;
+  background: transparent;
+  color: #e5e5e5;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-top button:hover {
+  background: #e5e5e5;
+  color: black;
+}
+
+
+/* ================= MAIN HERO ================= */
+/* SLIDER CONTAINER */
+.hero-slider {
+  position: relative;
+  height: 760px;
+  overflow: hidden;
+}
+
+/* EACH SLIDE */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 70px;
+
+  opacity: 0;
+  transition: 1s;
+}
+
+/* ACTIVE SLIDE */
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+
+/* FIRST SLIDE */
+.slide:nth-child(1) {
+  background: url('images/Hero/hero2.jpg') center/cover no-repeat;
+}
+
+/* SECOND SLIDE */
+.slide:nth-child(2) {
+  background: url('images/Hero/hero.jpg') center/cover no-repeat;
+}
+
+/* DARK OVERLAY FOR IMAGE */
+.slide:nth-child(2)::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  left: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+}
+
+.content p {
+  color: #facc15;
+  letter-spacing: 3px;
+}
+
+.content h1 {
+  font-size: 80px;
+  line-height: 0.95;
+}
+
+.content button {
+  padding: 12px 25px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+/* ================= CATEGORY GRID ================= */
+.categories {
+  padding: 50px;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+}
+
+.cat {
+  height: 150px;
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cat::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.cat:hover {
+  transform: scale(1.03);
+}
+
+.large {
+  grid-row: span 2;
+  height: 310px;
+}
+
+/* ================= PRODUCTS ================= */
+.products {
+  padding: 50px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* ================= PRODUCT CARD ================= */
+.card {
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* BADGE */
+.card::before {
+  content: "SALE";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  padding: 3px 6px;
+  font-size: 10px;
+  border-radius: 3px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card h4 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+/* STOCK */
+.in { color: #4caf50; }
+.out { color: red; }
+
+/* BUTTON */
+.card button {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: darkred;
+}
+
+/* ================= CART ================= */
+.cart-page {
+  padding: 50px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.cart-item img {
+  width: 80px;
+  border-radius: 6px;
+}
+
+.cart-info {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.cart-summary {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.cart-summary button {
+  padding: 12px 20px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= CHECKOUT ================= */
+.checkout-page {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+}
+
+.terms {
+  background: #111;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.order-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: red;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= ADMIN ================= */
+.admin-panel {
+  padding: 50px;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+}
+
+.admin-form button {
+  width: 100%;
+  padding: 10px;
+  background: red;
+  border: none;
+  color: white;
+}
+
+.admin-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.admin-card img {
+  width: 60px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+}
+
+.update-btn {
+  background: #4caf50;
+  color: white;
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .product-page {
+    flex-direction: column;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #0b1325;
+  padding: 50px 40px 20px;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  color: #aaa;
+  margin: 5px 0;
+}
+
+.footer-col a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.whatsapp-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #25d366;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #222;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 24px;
+}
+
+.view-all {
+  color: #ff3b3b;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}

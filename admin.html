@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Checkmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">CHECKMATE ADMIN</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<!-- ADMIN PANEL -->
+<section class="admin-panel">
+  <h2>Add New Product</h2>
+
+  <div class="admin-form">
+    <input id="pname" placeholder="Product Name">
+    <input id="price" placeholder="Price">
+    <input id="img" placeholder="Image URL">
+    <input id="stock" placeholder="Stock Quantity">
+    <input id="category" placeholder="Category (jersey/boots/retro)">
+    
+    <button onclick="addProduct()">Add Product</button>
+  </div>
+
+  <h2>Manage Products</h2>
+  <div id="admin-products"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

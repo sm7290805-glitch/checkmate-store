@@ -1,0 +1,218 @@
+/* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0b0f19;
+  color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: #0b0f19;
+  border-bottom: 1px solid #1c2235;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+nav a {
+  margin: 0 12px;
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.cart {
+  cursor: pointer;
+}
+
+/* ================= PREMIUM BANNER ================= */
+.page-banner {
+  height: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.retro-banner {
+  background: url('images/Hero/banner-retro.jpg') center/cover no-repeat;
+}
+
+/* OVERLAY (GRADIENT FOR PREMIUM LOOK) */
+.banner-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8), rgba(0,0,0,0.4));
+  top: 0;
+  left: 0;
+}
+
+/* TEXT */
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.banner-content p {
+  color: #ccc;
+  margin-top: 8px;
+}
+
+/* ================= PRODUCTS GRID ================= */
+.products {
+  padding: 50px;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+/* ================= PRODUCT CARD ================= */
+.card {
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  transform: translateY(20px);
+  opacity: 0;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* HOVER EFFECT (PREMIUM) */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* INFO */
+.info {
+  padding: 12px;
+}
+
+.info h4 {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #eee;
+}
+
+.price {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: linear-gradient(90deg, #ff0000, #cc0000);
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff1a1a, #990000);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #0b1325;
+  padding: 50px 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  color: #aaa;
+  margin: 5px 0;
+}
+
+.footer-col a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.whatsapp-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #25d366;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #222;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  #grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .products {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP STRIP -->
+<div class="top-strip">
+  <span>CHECKMATE — YOUR GAME, YOUR GEAR</span>
+  <span>100% QUALITY GUARANTEED</span>
+  <span>FREE SHIPPING ABOVE ₹999</span>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">CHECKMATE</div>
+
+  <nav>
+    <a href="jersey.html">Jerseys</a>
+    <a href="retro.html">Retro</a>
+    <a href="boots.html">Boots</a>
+    <a href="worldcup.html">World Cup 2026</a>
+    <a href="fan.html">Fan Version</a>
+    <a class="sale">Sale</a>
+  </nav>
+
+  <!-- SEARCH + CART -->
+  <div class="icons">
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchProduct()">
+    <span onclick="goCart()">🛒 (<span id="cart-count">0</span>)</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero-slider">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active">
+    <div class="content">
+      <p>WORLD CUP 2026 COLLECTION</p>
+      <h1>PRE-ORDER<br>NOW</h1>
+      <button onclick="window.location='worldcup.html'">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide">
+    <div class="content">
+      <p>AUTHENTIC RETRO JERSEYS</p>
+      <h1>RELIVE THE<br>GLORY DAYS</h1>
+      <button onclick="scrollToProducts()">EXPLORE</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- CATEGORY GRID -->
+<section class="categories">
+  <h2>SHOP BY CATEGORY</h2>
+  <div class="cat-grid">
+    
+    <div class="cat large"
+      onclick="window.location='jersey.html'"
+      style="background-image:url('images/Hero/collection-jerseys.jpg')">
+      CLUB PLAYER JERSEYS
+    </div>
+
+    <div class="cat"
+      onclick="window.location='boots.html'"
+      style="background-image:url('images/Hero/boots.jpg')">
+      BOOTS
+    </div>
+
+    <div class="cat"
+      onclick="window.location='retro.html'"
+      style="background-image:url('images/Hero/retro.jpg')">
+      AUTHENTIC RETRO
+    </div>
+
+    <div class="cat" 
+      onclick="window.location='fan.html'" 
+      style="background-image:url('images/retro/IMG-20250114-WA0073.jpg')">
+      FAN VERSION
+    </div>
+
+    <div class="cat"
+      onclick="window.location='worldcup.html'"
+      style="background-image:url('images/Hero/worldcup.jpg')">
+      WORLD CUP 2026
+    </div>
+
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="product-section">
+
+  <div class="section-header">
+    <h2>TRENDING NOW</h2>
+    <span class="view-all">VIEW ALL →</span>
+  </div>
+
+  <div id="products" class="product-grid"></div>
+
+</section>
+
+<script src="script.js"></script>
+<script src="hero.js"></script>
+</body>
+
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer").innerHTML = data;
+  });
+</script>
+</html>

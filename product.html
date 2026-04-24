@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product - Checkmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR (SAME AS HOME) -->
+<header class="navbar">
+  <div class="logo">CHECKMATE</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a>Jerseys</a>
+    <a>Boots</a>
+    <a class="sale">Sale</a>
+  </nav>
+
+  <div class="icons">
+    <span onclick="goCart()">🛒 (<span id="cart-count">0</span>)</span>
+  </div>
+</header>
+
+<!-- PRODUCT SECTION -->
+<section class="product-page">
+
+  <!-- LEFT IMAGE -->
+  <div class="product-img">
+    <img id="product-image" src="" alt="product">
+  </div>
+
+  <!-- RIGHT DETAILS -->
+  <div class="product-info">
+    <h2 id="product-name"></h2>
+    <p class="price" id="product-price"></p>
+
+    <p id="product-stock"></p>
+
+    <!-- SIZE -->
+    <label>Select Size:</label>
+    <select id="size">
+      <option>S</option>
+      <option>M</option>
+      <option>L</option>
+      <option>XL</option>
+    </select>
+
+    <!-- QUANTITY -->
+    <label>Quantity:</label>
+    <input type="number" id="qty" value="1" min="1">
+
+    <!-- BUY BUTTON -->
+    <button id="buy-btn" onclick="buyNow()">Buy via WhatsApp</button>
+
+  </div>
+
+</section>
+
+<!-- CUSTOMER FORM -->
+<section class="checkout">
+  <h3>Enter Delivery Details</h3>
+
+  <input id="name" placeholder="Full Name">
+  <input id="phone" placeholder="Phone Number">
+  <input id="address" placeholder="Full Address">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
